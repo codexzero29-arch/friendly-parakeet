@@ -221,7 +221,7 @@ runs:
     - name: 'Install pnpm'
       if: |-
         ${{ inputs.use_pnpm == 'true' }}
-      uses: 'pnpm/action-setup@41ff72655975bd51cab0327fa583b6e92b6d3061' # ratchet:pnpm/action-setup@v4
+      uses: 'pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115' # ratchet:pnpm/action-setup@v4
       with:
         version: 10
 
