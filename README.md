@@ -1,5 +1,5 @@
 # run-gemini-cli  
-
+ 
 ## Overview
 
 `run-gemini-cli` is a GitHub Action that integrates [Gemini] into your development workflow via the [Gemini CLI]. It acts both as an autonomous agent for critical routine coding tasks, and an on-demand collaborator you can quickly delegate work to.
